@@ -1,0 +1,15 @@
+{
+  "frontend/src/components/ImageGallery.tsx": "Image gallery component with main image display, thumbnail navigation, and touch/swipe support — fixed ternary expression used as statement (replaced with if/else) and updated `flex-shrink-0` to `shrink-0`.",
+  "frontend/src/components/CartDrawer.tsx": "Slide-in cart drawer showing cart items with quantity controls, subtotal, and checkout navigation — updated item price and subtotal displays to show prices directly in rupees without dividing by 100, using Indian locale formatting.",
+  "frontend/src/components/RecommendationsSection.tsx": "Horizontally scrollable product recommendations section for personalized or browsing-based suggestions — updated `flex-shrink-0` to `shrink-0`.",
+  "frontend/src/components/TrustBadges.tsx": "Trust badge strip displaying PCI compliance, SSL security, safe payments, and brand trust indicators — updated `flex-shrink-0` to `shrink-0`.",
+  "frontend/src/pages/CheckoutPage.tsx": "Multi-step checkout page (Contact, Address, Payment, Review) with order summary sidebar and trust badges — updated all `flex-shrink-0` to `shrink-0`.",
+  "frontend/src/pages/ProductDetailPage.tsx": "Product detail page with image gallery, quantity selector, add-to-cart, tabs, and recommendation sections — updated all price displays to show prices directly in rupees without dividing by 100, using Indian locale formatting throughout.",
+  "frontend/src/pages/ShopPage.tsx": "Shop page with category tabs, filter panel, sort controls, and responsive product grid — updated `flex-shrink-0` to `shrink-0`.",
+  "frontend/src/pages/BlogPostPage.tsx": "Full blog post detail page that fetches a post by ID, displays a hero cover image, article metadata, and richly formatted content paragraphs with a shop CTA at the bottom.",
+  "frontend/src/components/Header.tsx": "Sticky site header with logo, cart button, and navigation links — now includes an \"Our Story\" link to '/about' in both the desktop nav and the mobile menu drawer.",
+  "frontend/src/pages/AboutPage.tsx": "New \"Our Story\" page for Orian Rich Tea featuring a full-bleed hero section with the about-hero background image, the complete brand narrative divided into styled paragraphs with Playfair Display headings and decorative dividers, and a prominent closing tagline card — fully responsive for mobile and desktop.",
+  "frontend/src/App.tsx": "Main app component with TanStack Router configuration, now including the '/about' route wired to the new AboutPage alongside all existing routes (home, shop, product, checkout, blog).",
+  "frontend/src/components/Footer.tsx": "Site footer with brand info, social links, newsletter signup, and legal copy — the Company section's \"About Us\" entry is now a proper router Link to '/about' labeled \"Our Story\".",
+  "frontend/src/components/ProductCard.tsx": "Product card component displaying product image, name, rating, description, and price — updated `formatPrice` to display prices directly in rupees (no division by 100) using Indian locale formatting."
+}

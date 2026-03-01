@@ -1,0 +1,58 @@
+{
+  "kind": "build_request",
+  "title": "Update 250g product price to ₹139",
+  "projectName": "Orian Rich Tea",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "text": "Update the price of all 250g tea products in the backend actor's seeded product catalog to ₹139 (numeric value 139). Ensure this price is correctly reflected when products are fetched via any query (featured products, shop page, product detail, recommendations).",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "250  gms -RS 139"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All products in the backend with a 250g weight variant have their price set to 139.",
+        "Fetching product listings returns ₹139 for 250g products.",
+        "No other product prices are changed by this update."
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Ensure the frontend product cards, product detail pages, and shop page correctly display ₹139 for all 250g products after the backend price update, without any hardcoded price overrides in frontend components.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "250  gms -RS 139"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product cards on the homepage featured sections show ₹139 for 250g products.",
+        "The shop categories page shows ₹139 for 250g products.",
+        "The product detail page for 250g products shows ₹139 as the price.",
+        "No frontend component hardcodes a stale price for 250g products."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change prices for 500g or 1kg product variants.",
+    "Do not modify any immutable frontend paths."
+  ],
+  "nonGoals": [
+    "Adding new products or weight variants.",
+    "Changing the checkout or payment flow.",
+    "Updating any page layouts or visual theme."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

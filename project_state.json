@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Orian Rich Tea e-commerce website with a premium, conversion-optimized design. Features a full homepage with hero banner, featured sections, and benefits highlights. Includes product pages with detailed tabs, shop category pages with filters, seamless checkout with multiple payment options, marketing tools (newsletter popup, personalized recommendations, exit-intent offers), a blog section, social media integration, and a full footer. Mobile-first responsive design.",
+  "architectural_notes": [
+    "Premium warm visual theme — golden/earthy tea tones throughout",
+    "India-focused e-commerce: INR pricing, UPI/wallet payment support, India-wide delivery",
+    "Conversion-optimized UX: clear CTAs, trust badges, social proof elements"
+  ],
+  "known_issues": [],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-apply-a-warm-premium-visual-theme-throughout-the-app-deep-amber-golden-brown-and-cream-color-palette-elegant-serif-headings-paired-with-clean-sans-serif-body-text-rich-earthy-textures-as-subtle-backgrounds-generous-whitespace-with-card-based-product-layouts-enforce-this-theme-consistently-across-all-pages",
+      "title": "Apply a warm, premium visual theme throughout the app: deep amber, golden-brown, and cream color palette; elegant serif headings paired with clean sans-serif body text; rich earthy textures as subtle backgrounds; generous whitespace with card-based product layouts. Enforce this theme consistently across all pages.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-full-width-homepage-hero-section-displaying-a-high-resolution-generated-image-of-steam-rising-from-a-cup-of-rich-golden-tea-overlaid-with-the-headline-taste-the-richness-sip-the-tradition-and-a-prominent-shop-now-cta-button-that-scrolls-to-or-navigates-to-the-shop-categories-page",
+      "title": "Build a full-width homepage hero section displaying a high-resolution generated image of steam rising from a cup of rich golden tea, overlaid with the headline 'Taste the Richness. Sip the Tradition.' and a prominent 'Shop Now' CTA button that scrolls to or navigates to the shop categories page.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-four-featured-sections-on-the-homepage-best-sellers-tea-gift-packs-customer-favorites-and-special-offers-each-section-displays-a-row-of-product-cards-with-product-image-name-price-and-an-add-to-cart-button-seed-at-least-8-mock-products-across-categories-in-the-backend",
+      "title": "Add four featured sections on the homepage: 'Best Sellers', 'Tea Gift Packs', 'Customer Favorites', and 'Special Offers'. Each section displays a row of product cards with product image, name, price, and an 'Add to Cart' button. Seed at least 8 mock products across categories in the backend.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-benefits-highlights-strip-on-the-homepage-with-four-items-using-icons-and-short-labels-premium-handpicked-tea-fast-delivery-across-india-secure-payments-easy-returns",
+      "title": "Add a benefits highlights strip on the homepage with four items using icons and short labels: 'Premium handpicked tea', 'Fast delivery across India', 'Secure payments', 'Easy returns'.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-product-detail-page-for-each-product-example-orian-rich-tea-classic-blend-250g-the-page-must-include-an-image-gallery-with-multiple-product-photos-and-lifestyle-images-product-name-price-quantity-selector-and-add-to-cart-button-a-short-description-with-origin-and-flavor-notes-and-four-detail-tabs-description-story-harvest-details-taste-profile-aroma-flavor-depth-body-shipping-returns-and-reviews-star-ratings-text-below-the-main-section-show-frequently-bought-together-and-you-may-also-like-product-rows",
+      "title": "Build a product detail page for each product (example: 'Orian Rich Tea – Classic Blend 250g'). The page must include: an image gallery with multiple product photos and lifestyle images; product name, price, quantity selector, and 'Add to Cart' button; a short description with origin and flavor notes; and four detail tabs — Description (story, harvest details), Taste Profile (aroma, flavor depth, body), Shipping & Returns, and Reviews (star ratings + text). Below the main section, show 'Frequently Bought Together' and 'You May Also Like' product rows.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-shop-categories-page-with-five-category-sections-classic-teas-premium-blends-gift-packs-combo-offers-and-tea-accessories-include-filter-controls-by-price-range-weight-popularity-and-sort-controls-best-sellers-newest-display-product-cards-in-a-responsive-grid-with-a-quick-preview-hover-tap-effect",
+      "title": "Build a shop categories page with five category sections: Classic Teas, Premium Blends, Gift Packs, Combo Offers, and Tea Accessories. Include filter controls (by price range, weight, popularity) and sort controls (best sellers, newest). Display product cards in a responsive grid with a quick-preview hover/tap effect.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-multi-step-checkout-page-with-step-1-guest-or-account-based-contact-info-step-2-address-entry-and-delivery-schedule-selection-step-3-payment-method-selection-upi-credit-debit-card-wallet-step-4-order-summary-with-a-secure-checkout-cta-display-trust-badges-pci-compliant-ssl-secured-on-the-checkout-page",
+      "title": "Build a multi-step checkout page with: Step 1 — guest or account-based contact info; Step 2 — address entry and delivery schedule selection; Step 3 — payment method selection (UPI, credit/debit card, wallet); Step 4 — order summary with a secure checkout CTA. Display trust badges (PCI-compliant, SSL secured) on the checkout page.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-newsletter-signup-popup-that-appears-after-5-seconds-on-the-homepage-with-the-message-join-the-orian-tea-club-get-10-off-exclusive-offers-and-an-email-input-field-with-a-subscribe-button-the-popup-should-not-re-appear-once-dismissed-in-the-same-session",
+      "title": "Implement a newsletter signup popup that appears after 5 seconds on the homepage with the message: 'Join the Orian Tea Club — Get 10% OFF + Exclusive Offers!' and an email input field with a Subscribe button. The popup should not re-appear once dismissed in the same session.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-personalized-recommendations-section-on-the-homepage-and-product-pages-labeled-popular-with-customers-like-you-and-based-on-your-browsing-populate-with-mock-product-suggestions-from-the-backend",
+      "title": "Add a 'Personalized Recommendations' section on the homepage and product pages labeled 'Popular with customers like you' and 'Based on your browsing'. Populate with mock product suggestions from the backend.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-exit-intent-offer-overlay-that-triggers-when-the-user-s-mouse-moves-toward-the-top-of-the-browser-window-desktop-or-after-a-back-navigation-gesture-mobile-the-overlay-shows-a-discount-prompt-e-g-wait-here-s-15-off-your-first-order-with-a-dismiss-option-it-should-only-appear-once-per-session",
+      "title": "Implement an exit-intent offer overlay that triggers when the user's mouse moves toward the top of the browser window (desktop) or after a back-navigation gesture (mobile). The overlay shows a discount prompt (e.g., 'Wait! Here's 15% OFF your first order.') with a dismiss option. It should only appear once per session.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-fully-responsive-mobile-experience-the-add-to-cart-button-must-be-sticky-at-the-bottom-of-product-detail-pages-on-mobile-the-product-image-gallery-supports-swipe-gestures-and-a-tap-to-call-customer-support-button-tel-link-is-visible-on-mobile",
+      "title": "Build a fully responsive mobile experience: the 'Add to Cart' button must be sticky at the bottom of product detail pages on mobile; the product image gallery supports swipe gestures; and a 'tap-to-call' customer support button (tel: link) is visible on mobile.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-blog-section-accessible-from-the-main-navigation-display-at-least-three-sample-blog-posts-with-titles-benefits-of-rich-tea-how-to-brew-the-perfect-cup-and-tea-pairing-tips-each-post-has-a-cover-image-excerpt-and-a-full-article-view-store-blog-posts-in-the-backend-canister",
+      "title": "Build a blog section accessible from the main navigation. Display at least three sample blog posts with titles: 'Benefits of Rich Tea', 'How to Brew the Perfect Cup', and 'Tea Pairing Tips'. Each post has a cover image, excerpt, and a full-article view. Store blog posts in the backend canister.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-social-media-integration-section-on-the-homepage-simulating-an-instagram-style-feed-display-a-grid-of-6-mock-user-generated-content-images-labeled-with-the-hashtag-orianrichtea-link-each-image-to-a-placeholder-instagram-url",
+      "title": "Add a social media integration section on the homepage simulating an Instagram-style feed. Display a grid of 6 mock user-generated content images labeled with the hashtag #OrianRichTea. Link each image to a placeholder Instagram URL.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-footer-with-two-columns-of-quick-links-column-1-about-us-faqs-shipping-returns-contact-us-column-2-privacy-policy-terms-conditions-include-social-media-icon-links-for-facebook-instagram-and-youtube-display-the-orian-rich-tea-brand-name-and-a-brief-tagline-in-the-footer",
+      "title": "Build a footer with two columns of quick links: column 1 — About Us, FAQs, Shipping & Returns, Contact Us; column 2 — Privacy Policy, Terms & Conditions. Include social media icon links for Facebook, Instagram, and YouTube. Display the Orian Rich Tea brand name and a brief tagline in the footer.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-shopping-cart-users-can-add-products-from-any-page-view-cart-item-count-in-the-header-open-a-cart-sidebar-drawer-showing-item-details-quantities-subtotal-and-a-proceed-to-checkout-button-cart-state-must-persist-across-page-navigation-within-the-session",
+      "title": "Implement a shopping cart: users can add products from any page, view cart item count in the header, open a cart sidebar/drawer showing item details, quantities, subtotal, and a 'Proceed to Checkout' button. Cart state must persist across page navigation within the session.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-save-the-uploaded-orian-rich-logo-image-as-a-static-asset-at-frontend-public-assets-generated-or-logo-png-and-replace-the-current-text-based-or-placeholder-logo-in-the-header-component-with-this-image-the-logo-image-should-be-displayed-at-an-appropriate-size-height-48px-on-desktop-40px-on-mobile-and-must-remain-a-clickable-link-back-to-the-homepage",
+      "title": "Save the uploaded Orian Rich logo image as a static asset at 'frontend/public/assets/generated/or-logo.png' and replace the current text-based or placeholder logo in the Header component with this image. The logo image should be displayed at an appropriate size (height ~48px on desktop, ~40px on mobile) and must remain a clickable link back to the homepage.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-our-story-about-us-page-at-route-about-that-displays-the-full-orian-rich-brand-story-provided-by-the-user-the-page-must-include-a-hero-section-with-the-brand-name-and-a-warm-atmospheric-background-image-the-full-narrative-text-divided-into-clearly-styled-paragraphs-covering-the-brand-origin-philosophy-rich-moments-rich-conversations-rich-memories-and-the-closing-tagline-orian-rich-tea-taste-the-richness-feel-the-warmth-elegant-serif-headings-playfair-display-and-clean-sans-serif-body-text-lato-consistent-with-the-existing-warm-amber-cream-theme-and-a-decorative-section-divider-or-visual-element-e-g-a-tea-leaf-or-golden-line-between-paragraphs-add-a-link-to-this-page-in-the-main-navigation-header-desktop-and-mobile-menu-and-in-the-footer-s-first-column-of-quick-links-under-about-us",
+      "title": "Create an 'Our Story' / 'About Us' page at route '/about' that displays the full Orian Rich brand story provided by the user. The page must include: a hero section with the brand name and a warm atmospheric background image; the full narrative text divided into clearly styled paragraphs covering the brand origin, philosophy ('rich moments, rich conversations, rich memories'), and the closing tagline 'Orian Rich Tea — Taste the Richness. Feel the Warmth.'; elegant serif headings (Playfair Display) and clean sans-serif body text (Lato) consistent with the existing warm amber/cream theme; and a decorative section divider or visual element (e.g., a tea leaf or golden line) between paragraphs. Add a link to this page in the main navigation header (desktop and mobile menu) and in the Footer's first column of quick links under 'About Us'.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-frontend-product-cards-product-detail-pages-and-shop-page-correctly-display-139-for-all-250g-products-after-the-backend-price-update-without-any-hardcoded-price-overrides-in-frontend-components",
+      "title": "Ensure the frontend product cards, product detail pages, and shop page correctly display ₹139 for all 250g products after the backend price update, without any hardcoded price overrides in frontend components.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage with hero banner ('Taste the Richness. Sip the Tradition.'), featured sections (Best Sellers, Gift Packs, Customer Favorites, Special Offers), and benefits highlights",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Product pages with image gallery, key details (name, price, add-to-cart, quantity selector), description/taste/shipping/reviews tabs, and trust elements (ratings, Frequently Bought Together, You May Also Like)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Shop categories page with Classic Teas, Premium Blends, Gift Packs, Combo Offers, Tea Accessories; includes filters (price, weight, popularity) and sort options",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Seamless checkout with guest/account options, UPI/cards/wallets payment, address & delivery schedule, order summary, and trust badges (PCI, SSL)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Marketing features: newsletter popup ('Join the Orian Tea Club — Get 10% OFF'), AI-driven personalized recommendations, and exit-intent discount offers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Blog section with tea-related articles (benefits, brewing tips, pairing guides) and Instagram/social media feed integration with user-generated content (#OrianRichTea)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Mobile-responsive design with sticky Add to Cart button, swipe product gallery, and tap-to-call customer support",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Footer with quick links (About Us, FAQs, Shipping & Returns, Contact Us, Privacy Policy, Terms & Conditions) and social icons (Facebook, Instagram, YouTube)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add an 'About Us / Our Story' page featuring the Orian Rich brand story content provided by the user, including origin, philosophy, and tagline 'Taste the Richness. Feel the Warmth.'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Update the price of the 250g product to ₹139",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Update the price of the 250g tea product(s) in the backend seed data to ₹139. Ensure all seeded products with a 250g weight variant reflect a price of 139 (in rupees) in the backend actor's initial product data.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Update the price of all 250g tea products in the backend actor's seeded product catalog to ₹139 (numeric value 139). Ensure this price is correctly reflected when products are fetched via any query (featured products, shop page, product detail, recommendations).",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Orian Rich Tea",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

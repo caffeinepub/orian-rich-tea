@@ -1,0 +1,49 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update 250g product price to ₹139",
+  "requirements": [
+    {
+      "id": "REQ-20",
+      "summary": "Ensure the frontend correctly displays ₹139 for all 250g products after the backend price update",
+      "acceptanceCriteria": [
+        "Product cards on the homepage featured sections show ₹139 for 250g products.",
+        "The shop categories page shows ₹139 for 250g products.",
+        "The product detail page for 250g products shows ₹139 as the price.",
+        "No frontend component hardcodes a stale price for 250g products."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Review ProductCard component to ensure it displays product.price directly from backend data without any hardcoded price overrides or transformations. Verify the price is formatted as ₹{price} and that no conditional logic overrides 250g product prices."
+        },
+        {
+          "path": "frontend/src/pages/ProductDetailPage.tsx",
+          "operation": "modify",
+          "description": "Review ProductDetailPage to ensure it displays product.price directly from backend data without any hardcoded price overrides. Verify the price formatting matches ₹{price} and that no conditional logic alters 250g product prices."
+        },
+        {
+          "path": "frontend/src/pages/ShopPage.tsx",
+          "operation": "modify",
+          "description": "Review ShopPage to ensure product grids display product.price directly from backend data without any hardcoded price overrides. Verify no client-side filtering or sorting logic modifies 250g product prices."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Review HomePage featured product sections to ensure they display product.price directly from backend data through the FeaturedSection and ProductCard components without any price overrides for 250g products."
+        },
+        {
+          "path": "frontend/src/context/CartContext.tsx",
+          "operation": "modify",
+          "description": "Review CartContext to ensure cart item price calculations use product.price directly from backend data without any hardcoded overrides for 250g products."
+        },
+        {
+          "path": "frontend/src/components/CartDrawer.tsx",
+          "operation": "modify",
+          "description": "Review CartDrawer to ensure it displays product prices from backend data without any hardcoded overrides, and that subtotal calculations correctly reflect ₹139 for 250g products."
+        }
+      ]
+    }
+  ]
+}
